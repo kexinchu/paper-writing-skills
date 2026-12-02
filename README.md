@@ -1,6 +1,6 @@
 # Paper writing skills
 
-Claude Code skills for writing and revising systems and database papers (VLDB, SIGMOD, OSDI, SOSP, EuroSys, NSDI, ATC, MLSys).
+Claude Code skills for writing and revising systems and database papers (VLDB, SIGMOD, OSDI, SOSP, EuroSys, NSDI, ATC, MLSys), plus two skills for editing TikZ figures in draw.io.
 
 | Skill | Use for |
 |---|---|
@@ -11,8 +11,10 @@ Claude Code skills for writing and revising systems and database papers (VLDB, S
 | `systems-paper-design` | Design overview, mechanisms, equations, terminology, architecture figures |
 | `systems-paper-evaluation` | Evaluation section and its appendix: setups, ablations, tables, consistency of numbers |
 | `systems-paper-security` | Threat model, security analysis, attack evaluation, how guarantees are stated |
+| `tikz2drawio` | Convert a TikZ figure into an editable draw.io diagram that converts back to identical TikZ |
+| `drawio2tikz` | Convert an edited draw.io diagram back into TikZ, regenerating only the changed statements |
 
-Each section skill handles its own section and defers sentence-level wording to `academic-writing`.
+Each section skill handles its own section and defers sentence-level wording to `academic-writing`. The two figure skills share `scripts/tikzdrawio.py` (Python 3).
 
 ## Install (Claude Code)
 
