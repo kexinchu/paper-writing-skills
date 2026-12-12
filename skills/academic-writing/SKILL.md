@@ -70,7 +70,7 @@ Run the [reviewer pass](references/reviewer-pass.md): walk the text as a reviewe
 For LaTeX, follow [LaTeX safety](references/latex.md). Do not claim compilation or verification that was not performed.
 
 ### 5. Deliver
-- Chat: revised text first, in its original format and English; brief Chinese notes when the user writes Chinese, unless requested otherwise. No translation unless asked. If only text is requested, omit routine commentary; still flag material unresolved risks separately.
+- Chat: revised text first, in its original format and English; brief Chinese notes when the user writes Chinese, unless requested otherwise. Every English sentence written or rewritten carries a Chinese translation, and every complete sentence stays on one source line (see [shared workflow](references/shared-workflow.md)). If only text is requested, omit routine commentary; still flag material unresolved risks separately.
 - Review: prioritize findings with location, issue, rationale and actionable suggestion. Separate writing defects from research defects. For a section or full-paper review, use the [review report format](references/review-report.md).
 - File edits: edit only authorized targets after the plan is confirmed, preserve source formatting, and list every change as original/new text in code blocks. Avoid creating unsolicited reports or committing changes.
 - Draft: distinguish supplied facts from unresolved placeholders; never present placeholders as findings.
