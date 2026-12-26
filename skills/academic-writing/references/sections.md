@@ -12,7 +12,7 @@
 | Threat model / Security analysis | attacker capabilities, numbered conditions, lemmas, scope | no informal goal stronger than the lemmas; see `systems-paper-security` |
 | Implementation | actual implementation and reproducibility | distinguish planned from built |
 | Evaluation | question, comparison, condition, result, interpretation | preserve metric and baseline; no invented explanation |
-| Related work | comparison along meaningful axes | preserve citation scope; no unverified absence claims |
+| Related work | comparison along meaningful axes | preserve citation scope; no unverified absence claims; run the citation read of `correctness-pass.md` |
 | Discussion | limitations, applicability, costs | no unsupported generalization |
 | Conclusion | key finding and lesson | no new evidence or promises |
 

@@ -66,6 +66,7 @@ Internally track entities, actions, conditions, negation, quantifiers, metrics, 
 ### 4. Verify before returning
 Compare original and revised text, not just fluency. Verify every claim, number, unit, comparator, qualifier, polarity, causal relation, technical term, citation association and mathematical expression. Ensure no important content is lost or added; run the deletion audit in [semantic fidelity](references/semantic-fidelity.md) for every removed phrase. Revert unsafe edits. Check that paragraph reordering has not moved evidence away from its claim.
 Also check what the text **implies without saying**: a blanket default ("unless stated otherwise"), a neighboring paragraph, a heading, or a caption can attach a condition or a cause to a result. See "Implied claims" in [semantic fidelity](references/semantic-fidelity.md).
+When the text has equations, proofs, or statements about cited work, run the [correctness pass](references/correctness-pass.md) before polishing.
 Run the [reviewer pass](references/reviewer-pass.md): walk the text as a reviewer outside the subfield, sentence by sentence, plus the figure-only, skim, term, and number reads; fix every blocking item before returning.
 For LaTeX, follow [LaTeX safety](references/latex.md). Do not claim compilation or verification that was not performed.
 
@@ -74,7 +75,7 @@ For LaTeX, follow [LaTeX safety](references/latex.md). Do not claim compilation 
 - Review: prioritize findings with location, issue, rationale and actionable suggestion. Separate writing defects from research defects. For a section or full-paper review, use the [review report format](references/review-report.md).
 - File edits: edit only authorized targets after the plan is confirmed, preserve source formatting, and list every change as original/new text in code blocks. Avoid creating unsolicited reports or committing changes.
 - Draft: distinguish supplied facts from unresolved placeholders; never present placeholders as findings.
-- If the passage already reads well, leave it unchanged. Do not manufacture edits.
+- If the passage already reads well, say so and leave it unchanged. Do not manufacture edits or offer alternatives nobody asked for.
 
 ## Final gate
 A single introduced semantic error is a failed revision even if the prose is more readable. Unresolved pre-existing research issues are not editing failures when clearly disclosed. Keep the output proportional to the task; do not expose internal ledgers unless useful or requested.
@@ -82,6 +83,7 @@ A single introduced semantic error is a failed revision even if the prose is mor
 ## Resources (load on demand)
 - [Shared workflow and standing rules for all paper sections](references/shared-workflow.md)
 - [Reviewer pass: read as the reviewer, mandatory after every draft](references/reviewer-pass.md)
+- [Correctness pass: mathematics, citations, then language](references/correctness-pass.md)
 - [Source principles and provenance](references/sources.md)
 - [Semantic fidelity and claim audit](references/semantic-fidelity.md)
 - [Information flow and paragraph revision](references/information-flow.md)

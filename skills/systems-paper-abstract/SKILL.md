@@ -93,6 +93,7 @@ No numbers in this paragraph: the reader accepts the problem from the causal cha
 - [ ] External numbers checked against the cited paper's exact definition (what is measured, from what to what) and cited; never present a cited number as "on our datasets". If the paper cannot be accessed, say so instead of asserting.
 - [ ] Scope words match the evidence ("most" vs "many", "every" vs "later"); umbrella terms cover every member of a baseline class.
 - [ ] Acronyms defined once in the abstract and again at first use in the body, never re-expanded later; acronyms the abstract never reuses are not defined there.
+- [ ] The core-idea sentence claims no more than the contribution's class (new mechanism, adaptation, combination, finding).
 - [ ] Attribution claims ("the gain comes from X", a shared purpose for merged mechanisms) are not stronger than the ablations.
 - [ ] Abstract, intro contribution list, and conclusion state the same numbers in the same terms.
 - [ ] Abstract, intro (bold insight, contributions), and conclusion use the same insight wording, the same verb for each role (e.g., "sent" for the insight, "hold" for the threshold condition), the same result order (security before performance), the same tense (past for experiments), and the same comparator phrasing.

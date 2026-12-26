@@ -55,6 +55,8 @@ Before editing a formula-heavy subsection, make a table: equation, what it is us
 - **Statistics and thresholds get their reason where they are defined.** Say why this statistic and not a neighbor ("each epoch has about 3,800 searches, so P99 rests on the 38 slowest and fluctuates; P95 is stable"), and give each threshold's meaning, value, and how it is measured (baseline period, multiplier) in the mechanism's own paragraph.
 - Explain each term of a kept formula ("the numerator counts ordered pairs within a component") and give one numeric example, ideally computed from a figure (and state the figure's `k` if it differs from the text's).
 - Prefer words for simple rules ("considers u->v only if u and v are in different groups and u's group cannot reach v's"); prefer a short inline formula when the words get convoluted (a trend update with clip).
+- **Only remove or correct, never add.** Do not introduce a variable, constraint, or assumption to make the design look more formal. A rule that one sentence states exactly needs no equation.
+- **Check that each kept equation holds**: run the mathematics read of `academic-writing/references/correctness-pass.md` and report its verdicts next to the audit table.
 - Report the equation count before/after and the symbol list after.
 
 ## Terminology
@@ -93,7 +95,7 @@ Add questions a reviewer might raise but that should not be answered in the text
 
 - [ ] Overview is idea + numbered steps tied to challenges, not a component list or section preview.
 - [ ] Each subsection: problem -> intuition -> (goal) -> mechanism -> bound; online variant first; no reasoning gaps.
-- [ ] Equation audit done; every remaining symbol explained at first use; one symbol per quantity.
+- [ ] Equation audit done, no model element added, every kept equation has a verdict; every remaining symbol explained at first use; one symbol per quantity.
 - [ ] Standard terms used; no word in two senses; borrowed metrics cited; term table consistent across text, figures, overview, implementation, appendix.
 - [ ] Implementation facts confirmed by the user, not guessed; parameters without given values stay symbolic.
 - [ ] Figures: semantic colors, in-figure legend, matching numbers/labels, rendered font >= 6.5-7 pt, no `\linewidth` whitespace, rendered and inspected.

@@ -4,6 +4,10 @@
 
 - Plan first: give a detailed, sentence-level plan (new text, reason, supporting table/figure for each number) and edit files only after I explicitly confirm.
 - Plan from the paper text, not from source code or logs, unless I ask.
+- Keep the research question, model, results, and conclusions fixed; compare every round with the first version, and ask before changing any of them.
+- Do not add variables, assumptions, constraints, or mechanisms, and do not raise the size of a contribution.
+- Check mathematics and citations separately from language; mark a citation whose source was not read as not verified.
+- Stop when the text is ready; do not keep rewording.
 - Keep length growth minimal and report the page/line impact of every change.
 - Compare against classes of prior work (e.g., "periodic repair", "dynamic indexes"); do not single out one competitor as the only or closest work.
 - No defensive writing: do not add sentences that expose weaknesses a reader would not otherwise ask about. Never write anything false or imply results the data does not show.

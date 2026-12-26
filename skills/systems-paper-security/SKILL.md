@@ -34,6 +34,7 @@ Sentence-level wording, claim strength, implied claims, and the final semantic g
 - **Label arguments honestly**: "Proof sketch." unless the proof is complete; "Reasoning." reads as informal.
 - **State the inequality or condition in the lemma** (e.g., h + m − 1 < k) and define every symbol at first use.
 - **Scope paragraph**: what the lemma determines (whether a hit is returned, hence the cached length) and what lies outside it, stated as a positive fact, not as a defensive disclaimer.
+- **Proof check.** Run the mathematics read of `academic-writing/references/correctness-pass.md` on every lemma. Each assumption is stated in the threat model or the lemma and holds in the design as the paper describes it; an assumption found missing is reported, not added.
 - One sentence per claim; split semicolon chains.
 - **Proof wording.** Place "even if <component fails>" where it modifies the bound, not inside an "only if" condition. Replace vague outcomes ("stays protected", "bounds exposure") with the lemma's conclusion. Count in the lemma's terms ("ever insert", not "hold", when the lemma counts insertions).
 - **Every outside guarantee has its sentence here.** Each guarantee the abstract or intro states maps to one lemma or one explicit sentence of the analysis, including the guarantee of a complementary safeguard (e.g., a flagged secret is withheld even when k tenants hold it).

@@ -11,6 +11,21 @@ Example: At recall 0.95, system A reduces median latency by up to 28% relative t
 ## Claim strength
 Goal: aims to; capability: can; observation: observed/measured; hypothesis: may; proof: guarantees under specified assumptions. Preserve differences. Do not add uncertainty mechanically to established facts. Do not change association into causation or a sufficient condition into a necessary condition. Preserve implementation versus planned design.
 
+## Basis of each claim
+Mark every claim internally as *derived* (follows from stated definitions and assumptions), *measured* (a table or figure shows it), or *conjectured* (a plausible explanation no run isolates). The verb must match: "is bounded by" or "implies"; "measured", "is", or "reduces"; "may", "likely", or "is consistent with". A derivation does not show that a system behaves that way, and a measurement does not show that a property always holds. A conjecture never moves into an abstract, a title, or a contribution as a finding.
+
+## Size of each contribution
+Classify every contribution by what the paper supports, then use the wording of that class:
+
+| Class | Test | Wording |
+|---|---|---|
+| New mechanism | no cited work has the same principle | "we propose" |
+| Adaptation | a known technique, changed for this setting | "we adapt X to Y by ..." |
+| Combination | known techniques whose joint use is the point | "we combine X and Y so that ..." |
+| Finding | a measurement others have not reported | "we show", "we measure" |
+
+For each, name the closest prior work, the one difference, and the evidence for that difference. If the ablation does not show that the difference helps, say so to the user before writing the claim. Do not raise a class on your own, and do not write "paradigm", "theory", "framework", or "fundamentally" for an adaptation or a combination. Naming the class plainly is not a weakness to hide: a reviewer who knows the prior work will find it.
+
 ## Evidence audit
 Performance: metric, baseline, conditions. Scalability: varied scale and corresponding behavior. Correctness: stated invariant/proof or appropriately scoped testing. Novelty: verified comparison. Generality: tested scope or justified argument. Causal claims: mechanism and evidence suitable to inference. Statistical claims: preserve significance, uncertainty, sample size and test when stated. Missing evidence is a finding, not a license to add evidence.
 
