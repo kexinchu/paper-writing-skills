@@ -9,15 +9,17 @@ A method for evaluation sections whose every claim a reviewer can trace to one c
 
 ## Workflow (always in this order)
 
-**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no defensive sentences and no foregrounded weaknesses, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
+**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
 
 1. **Read** the whole subsection, its tables and figures, the design subsection it evaluates, and the Discussion and appendix parts that quote the same results. The numbers written in the paper are authoritative; when a fact is missing from the text, ask.
 2. **One subsection at a time**, diagnosis table first.
 3. **Experiment facts to ask about**: which admission/scheduling mode, which baseline configuration, which queries replace the distribution, which vectors are deleted, which parameter value a point is measured at. Skip the item and ask again rather than write a placeholder.
-4. **Propagate** every changed number or claim (see Consistency sweep).
+4. **Plan dependent edits; propagate only after approval** every changed number or claim (see Consistency sweep).
 5. **Outsider-reviewer pass** after each subsection and over the appendix, using the setup checklist below; also check main/appendix redundancy.
 
-Sentence-level wording, claim strength, and the final semantic gate follow the `academic-writing` skill; this skill wins where the two differ.
+Sentence-level wording, claim strength, and the final semantic gate follow the `academic-writing` skill; this skill refines section-specific checks only; the shared revision contract, semantic fidelity and author consent remain mandatory.
 
 ## Writing
 

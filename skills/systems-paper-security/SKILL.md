@@ -9,14 +9,16 @@ A method for the threat model, the security analysis, and the attack evaluation 
 
 ## Workflow (always in this order)
 
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
 1. **Read before planning.** Read the threat model, the security analysis, the design subsections that enforce the conditions, the attack experiments, and every place a guarantee is stated (abstract, intro, contributions, related work, conclusion). The paper text is the source of truth.
 2. **Compare with exemplars when asked.** Use recent papers of the target venue that have a security model (for VLDB, e.g., SWAT, OasisDB) in addition to best papers. Learn how they state the attacker and the guarantee; do not copy their layout. Do not adopt parenthesized numbered lists of prior-work flaws or promotional adjectives.
 3. **Diagnose, then plan sentence by sentence.** Table of problems with locations; then new text, reason, and the lemma/table behind each claim. Wait for confirmation before editing.
 4. **Ask instead of guessing** what the attacker controls, which configuration an attack ran under (detector enabled or disabled, which threshold), and what a lemma assumes. Numbered questions, never placeholders.
-5. **Propagate** every change of a condition, lemma name, or guarantee wording to the design, evaluation, abstract, intro, related work, and conclusion.
+5. **Plan dependent edits; propagate only after approval** every change of a condition, lemma name, or guarantee wording to the design, evaluation, abstract, intro, related work, and conclusion.
 6. **Rebuild and report** with original/new text in code blocks.
 
-Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill wins where the two differ. The shared steps and standing rules are in `academic-writing/references/shared-workflow.md`; run its reviewer pass on every draft.
+Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill refines section-specific checks only; the shared revision contract, semantic fidelity and author consent remain mandatory. The shared steps and standing rules are in `academic-writing/references/shared-workflow.md`; run its reviewer pass on every draft.
 
 ## Threat model
 

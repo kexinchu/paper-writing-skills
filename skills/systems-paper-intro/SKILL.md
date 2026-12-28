@@ -9,7 +9,9 @@ A paragraph-by-paragraph method for introductions in which every paragraph has o
 
 ## Workflow (always in this order)
 
-**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no defensive sentences and no foregrounded weaknesses, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
+**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
 
 1. **Read** the abstract, the whole introduction, the observation/motivation section, the design overview, the main results table(s), and the conclusion.
 2. **Go paragraph by paragraph.** Plan one paragraph (or one tightly coupled pair) at a time. For each sentence give: the new text, why, and the table/figure/citation behind each number. Wait for confirmation before editing.
@@ -20,7 +22,7 @@ A paragraph-by-paragraph method for introductions in which every paragraph has o
 3. **Run a global repetition pass** after the paragraphs are done (see "Repetition audit").
 4. **Co-author and advisor comments override these defaults.** When a co-author leaves a template or margin comments (e.g., `\pw{...}`), never edit the comment itself; fill its placeholders with short phrases and change its wording only for grammar or for claims the data does not support (e.g., "comparable" when recall is higher, "the majority of" when each shortcoming belongs to a different class), and list every such deviation with its reason.
 
-Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill wins where the two differ.
+Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill refines section-specific checks only; the shared revision contract, semantic fidelity and author consent remain mandatory.
 
 ## Paragraph roles (default skeleton)
 

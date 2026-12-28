@@ -2,7 +2,8 @@
 
 ## Paper writing and revision
 
-- Plan first: give a detailed, sentence-level plan (new text, reason, supporting table/figure for each number) and edit files only after I explicitly confirm.
+- Plan first: instantiate independent Writer and Reviewer agents for every draft/revision. Follow the academic-writing shared workflow. Writer creates and iterates a minimal bilingual sentence-level plan; Reviewer audits the exact candidate, original and diff. Return only a reviewed plan or NO_CHANGE after all applicable dimensions (novelty presentation, technical soundness, clarity, accuracy, consistency, readability) score >=8/10 and there are no blocking/major issues. Disclose delegation or evidence blockers; never invent approval. Edit files only after I explicitly confirm the exact reviewed plan.
+- Minimum necessary revision: keep every adequate span; justify each change with a concrete defect, impact, and smallest sufficient edit. Do not impose a template or rewrite a section when local edits suffice. Record accepted/rejected edits and stop when ready.
 - Plan from the paper text, not from source code or logs, unless I ask.
 - Keep the research question, model, results, and conclusions fixed; compare every round with the first version, and ask before changing any of them.
 - Do not add variables, assumptions, constraints, or mechanisms, and do not raise the size of a contribution.
@@ -10,7 +11,7 @@
 - Stop when the text is ready; do not keep rewording.
 - Keep length growth minimal and report the page/line impact of every change.
 - Compare against classes of prior work (e.g., "periodic repair", "dynamic indexes"); do not single out one competitor as the only or closest work.
-- No defensive writing: do not add sentences that expose weaknesses a reader would not otherwise ask about. Never write anything false or imply results the data does not show.
+- No gratuitous defensive writing: avoid immaterial speculative objections, but never hide material limitations, contradictory evidence, required disclosures, or conditions needed to interpret results. Never write anything false or imply results the data does not show.
 - The main paper must not cite its own appendix or full version unless I say so.
 - No explanatory parentheses: use parentheses only for section/figure/table pointers, citations, first acronym definitions, class member lists, and hardware specs; put explanations, examples, and extra numbers into the main clause or a separate sentence.
 - After editing, list every change as original text / new text in code blocks so I can copy it to Overleaf.

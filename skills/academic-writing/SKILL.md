@@ -7,7 +7,7 @@ description: Edit, polish, rewrite, review, or draft English academic papers and
 ## Mission
 Produce plain, precise, concise, natural academic English. Make complex ideas easy to understand without simplifying the underlying science. Default to local editing; escalate depth only as permitted below. Do not mistake ornate language for scholarly quality.
 
-The paper is written for reviewers, and it is written to be accepted. A reviewer who cannot follow the text will not accept it, so being understood by the reviewer is the first requirement. Every draft passes the [reviewer pass](references/reviewer-pass.md) before it is shown to the user.
+The paper is written for reviewers, and it is written to be accepted. A reviewer who cannot follow the text will not accept it, so being understood by the reviewer is the first requirement. Every revision or draft uses an independent Writer and Reviewer, a minimum necessary patch, and the six-dimensional quality gate before any approved plan is shown to the user.
 
 ## Priority (highest first)
 1. Preserve facts, technical meaning, attribution, uncertainty, and author intent.
@@ -16,23 +16,26 @@ The paper is written for reviewers, and it is written to be accepted. A reviewer
 4. Improve precision, concision, and terminology consistency.
 5. Correct grammar and style. Honor venue requirements and explicit user constraints where compatible with the above.
 
-## User and project rules override this skill
-The user's global instructions (CLAUDE.md), the matching systems-paper-* section skill, and project lesson files win over the defaults below. The shared workflow and standing rules for paper files are in [shared workflow](references/shared-workflow.md): plan and wait for confirmation, ask instead of guessing, re-read before editing, no defensive sentences and no foregrounded weaknesses, no explanatory parentheses, respect hand edits, original/new text after editing. In addition:
-- **A scope boundary** is stated as a positive, quantified fact.
+## Mandatory shared revision protocol
+Read [shared workflow](references/shared-workflow.md), [minimal revision](references/minimal-revision.md), [multi-agent workflow](references/multi-agent-workflow.md) and [quality rubric](references/quality-rubric.md) before any revision or draft. The coordinating agent must instantiate two genuinely independent agents (Writer and Reviewer), not role-play self-review. They iterate on the exact bilingual sentence-level plan and assembled candidate until every applicable reviewer score is at least 8/10, all major/blocking issues are resolved, and every change is justified. If already adequate, approve KEEP. If unavailable or materially blocked, disclose and ask rather than claim approval. No manuscript file edits before explicit confirmation of the reviewed plan.
+
+## User and project rules
+The user's explicit instructions govern scope and project conventions. Load the matching section skill when the target section is known; for isolated text with unknown section, use academic-writing alone and report consequential context limits. The matching section skill and project lesson files refine section-specific defaults, but never bypass minimum necessary revision, semantic fidelity, independent review, the quality gate or author approval. Section templates are diagnostic for existing text, not mandatory rewrites. The shared workflow and standing rules for paper files are in [shared workflow](references/shared-workflow.md): plan and wait for confirmation, ask instead of guessing, re-read before editing, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, respect hand edits, original/new text after editing. In addition:
+- **A scope boundary** is stated plainly with a verified quantified fact when one is provided or supported; never invent a number to meet a style rule.
 - **Project term lists are binding** (one term per concept), together with the register list in [language style](references/language-style.md).
 
 ## Select mode
 | Mode | Trigger | Permission |
 |---|---|---|
 | Proofread | grammar, typo, minimal edits | Fix unambiguous errors only |
-| Polish (default) | polish, improve wording, 润色 | Local wording, syntax, sentence order within a paragraph if clearly equivalent |
-| Rewrite | rewrite, restructure, improve flow, 重写 | Reorder/split/merge paragraphs within requested scope; preserve arguments |
+| Polish (default) | polish, improve wording, 润色 | Only justified local wording/syntax; preserve order unless necessary |
+| Rewrite | rewrite, restructure, improve flow, 重写 | Reorder/split/merge only if necessary within requested scope; preserve arguments |
 | Review | critique, audit, analyze, review, 检查, 审阅, 审稿 | Diagnose only unless edits requested |
 | Draft | write from notes, draft, 撰写 | Organize supplied facts into new prose; identify missing inputs |
 
 If a local edit cannot solve a structural problem, run a deeper diagnostic automatically, but do not apply out-of-scope structural or substantive changes. Report the issue and a proposed remedy separately. Explicit user permission to restructure is not permission to invent or strengthen facts. For mixed requests, apply the narrowest adequate mode to each passage. Do not ask about mode if intent is clear.
 
-## Workflow
+## Writer workflow (Reviewer independently checks the candidate; coordinator enforces the gate)
 ### 0. Establish scope and context
 - Read requested text and nearby paragraphs; inspect relevant definitions, figures, results, and macros when accessible. For repository edits, inspect the target and current diff before editing; do not touch unrelated files.
 - Identify section, audience, genre, target length, venue conventions and author voice if available. Do not assume a venue or a result.
@@ -67,22 +70,27 @@ Internally track entities, actions, conditions, negation, quantifiers, metrics, 
 Compare original and revised text, not just fluency. Verify every claim, number, unit, comparator, qualifier, polarity, causal relation, technical term, citation association and mathematical expression. Ensure no important content is lost or added; run the deletion audit in [semantic fidelity](references/semantic-fidelity.md) for every removed phrase. Revert unsafe edits. Check that paragraph reordering has not moved evidence away from its claim.
 Also check what the text **implies without saying**: a blanket default ("unless stated otherwise"), a neighboring paragraph, a heading, or a caption can attach a condition or a cause to a result. See "Implied claims" in [semantic fidelity](references/semantic-fidelity.md).
 When the text has equations, proofs, or statements about cited work, run the [correctness pass](references/correctness-pass.md) before polishing.
-Run the [reviewer pass](references/reviewer-pass.md): walk the text as a reviewer outside the subfield, sentence by sentence, plus the figure-only, skim, term, and number reads; fix every blocking item before returning.
+Submit the assembled candidate and patch contract to the independent Reviewer via [multi-agent workflow](references/multi-agent-workflow.md). Reviewer runs the [reviewer pass](references/reviewer-pass.md) and [quality rubric](references/quality-rubric.md), compares original/candidate, checks every edit's necessity and returns findings. Writer addresses each finding; only the Reviewer can approve final version. For pure diagnostic review, report findings without applying edits.
 For LaTeX, follow [LaTeX safety](references/latex.md). Do not claim compilation or verification that was not performed.
 
 ### 5. Deliver
-- Chat: revised text first, in its original format and English; brief Chinese notes when the user writes Chinese, unless requested otherwise. Every English sentence written or rewritten carries a Chinese translation, and every complete sentence stays on one source line (see [shared workflow](references/shared-workflow.md)). If only text is requested, omit routine commentary; still flag material unresolved risks separately.
+- Chat: return the independently approved bilingual sentence-level plan (original/new English and Chinese translation of each new sentence, exact location, change ID/level, reason, evidence and reviewer verdict), original/candidate scores, and KEEP spans. Keep trivial plans compact. If blocked, report the reason, not an approved plan. Every English sentence written or rewritten carries a faithful Chinese translation; every complete LaTeX sentence stays on one source line.
 - Review: prioritize findings with location, issue, rationale and actionable suggestion. Separate writing defects from research defects. For a section or full-paper review, use the [review report format](references/review-report.md).
 - File edits: edit only authorized targets after the plan is confirmed, preserve source formatting, and list every change as original/new text in code blocks. Avoid creating unsolicited reports or committing changes.
 - Draft: distinguish supplied facts from unresolved placeholders; never present placeholders as findings.
 - If the passage already reads well, say so and leave it unchanged. Do not manufacture edits or offer alternatives nobody asked for.
 
 ## Final gate
-A single introduced semantic error is a failed revision even if the prose is more readable. Unresolved pre-existing research issues are not editing failures when clearly disclosed. Keep the output proportional to the task; do not expose internal ledgers unless useful or requested.
+A single introduced semantic error is a failed revision even if the prose is more readable. An unresolved material research issue blocks the relevant approval (report it separately; do not silently change research). Only the independent Reviewer can PASS the exact candidate; every applicable dimension must score >=8, no blocking/major findings remain, and changes must be necessary. No arbitrary score inflation or averaging. Preserve accepted decisions using the [revision ledger](references/revision-ledger.md). Keep the output proportional to the task; do not expose internal ledgers unless useful or requested.
 
 ## Resources (load on demand)
 - [Shared workflow and standing rules for all paper sections](references/shared-workflow.md)
-- [Reviewer pass: read as the reviewer, mandatory after every draft](references/reviewer-pass.md)
+- [Reviewer pass: independent reader and differential review](references/reviewer-pass.md)
+- [Minimal revision](references/minimal-revision.md)
+- [Quality rubric](references/quality-rubric.md)
+- [Multi-agent workflow](references/multi-agent-workflow.md)
+- [Revision ledger](references/revision-ledger.md)
+- [Worked iterative example](examples/revision-cycle.md)
 - [Correctness pass: mathematics, citations, then language](references/correctness-pass.md)
 - [Source principles and provenance](references/sources.md)
 - [Semantic fidelity and claim audit](references/semantic-fidelity.md)

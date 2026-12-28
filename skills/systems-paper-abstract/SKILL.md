@@ -11,16 +11,18 @@ The abstract is read before the reader knows anything about the paper. It persua
 
 ## Workflow (always in this order)
 
-**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no defensive sentences and no foregrounded weaknesses, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
+**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
 
 1. **Read** the current abstract, the introduction (motivation paragraphs + contribution list), the conclusion, and the main results table(s).
 2. **Diagnose.** Compare the abstract against the rules below and list concrete problems (structure, jargon, missing evidence, over/under-claims, inconsistency with intro/conclusion).
 3. **Compare with exemplars when asked** (or when the user questions the overall quality). Take 1-2 abstracts from the target venue's recent best-paper awards (award page, then the PVLDB/proceedings PDF; extract text with `pdftotext`, since fetch tools return binary PDFs). Compare in a table on fixed dimensions: numbers in the problem paragraph, definitions and coined terms, core-idea sentence, how much mechanism detail, numbers in the results, longest and average sentence length, word count. Adapt to genre: a performance or maintenance paper keeps relative numbers in its results (as Garnet does); a framework paper may persuade by integrations instead.
 4. **Plan** sentence by sentence; flag every claim the data does not support and offer the narrowest true version.
-5. **Propagate** to the targets listed under "Propagation targets".
+5. **Plan dependent edits; propagate only after approval** to the targets listed under "Propagation targets".
 6. **Rebuild**; if over length, propose cuts in a stated order, not silently.
 
-Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill wins where the two differ.
+Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill refines section-specific checks only; the shared revision contract, semantic fidelity and author consent remain mandatory.
 
 ## Structure: one or two paragraphs
 
@@ -99,7 +101,7 @@ No numbers in this paragraph: the reader accepts the problem from the causal cha
 - [ ] Abstract, intro (bold insight, contributions), and conclusion use the same insight wording, the same verb for each role (e.g., "sent" for the insight, "hold" for the threshold condition), the same result order (security before performance), the same tense (past for experiments), and the same comparator phrasing.
 - [ ] Deletion audit done; term collisions flagged.
 - [ ] No word that needs the body to decode or that the register list rejects ("interference", "budget", an unexplained "gap"): name the concrete cost or quantity instead.
-- [ ] Shared checklist (`shared-workflow.md`) done: no defensive sentence or foregrounded weakness, no explanatory parentheses, propagated, build clean, diffs reported.
+- [ ] Shared checklist (`shared-workflow.md`) done: no gratuitous defensive sentence; preserve material limitations, no explanatory parentheses, propagated, build clean, diffs reported.
 
 ## Propagation targets
 

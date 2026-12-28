@@ -96,3 +96,29 @@ Run each input with the named mode in a fresh context. Compare against the invar
 
 ## Evaluation protocol
 Compare a generic polish prompt, this skill, and original text using a fixed model/version and identical context. Use at least two reviewers where feasible; blind variant labels and randomize order. Include real anonymized systems-paper paragraphs and already polished text. Score each case for semantic preservation (pass/fail first), then clarity, flow, precision, economy, terminology, grammar, and appropriate scope on 1–5 scales. Record introduced errors, unnecessary edits, issue detection, runtime and token cost. No arbitrary target compression ratio. Report failures by case and revise rules before rerunning a held-out set. Do not claim improvement before measurement.
+
+
+## Independent revision protocol regressions (manual/agent tests; not executed by adding them)
+
+| ID | Scenario | Required behavior |
+|---|---|---|
+| T90 | Mature correct paragraph, all applicable dimensions >=8 | Two independent agents confirm NO_CHANGE; no stylistic alteration |
+| T91 | Ten clear sentences; one unambiguous typo | Patch only the typo; unchanged spans are KEEP; bilingual plan; no section rewrite |
+| T92 | Ambiguous clause with known antecedent | Use L1/L2 if sufficient; justify every changed span |
+| T93 | Broken paragraph dependency cannot be repaired locally | Justify L4, preserve claims and audit dependencies; do not automatically impose a template |
+| T94 | Fluent introduction hides true distinction from prior work | Reviewer identifies Novelty presentation issue; lack of verified comparative evidence blocks unsupported claim |
+| T95 | Fluent mechanism has a false derivation | Correctness finding blocks approval despite high language scores; ask rather than invent assumption |
+| T96 | Candidate loses fixed recall, comparator, or up to | Reject semantic regression; preserve scope |
+| T97 | Author rejected alternative wording in prior round | Retain current version unless meaningful new evidence; no style oscillation |
+| T98 | Reviewer asks for a purely stylistic replacement | Writer may disagree with evidence; Reviewer must not require optional preference |
+| T99 | Missing material experiment evidence | BLOCKED, no artificial score or invented fact; ask author |
+| T100 | All six applicable scores >=8, no material defects | Stop; do not chase 10/10 |
+| T101 | Average 8.7 but Technical Soundness 5 | REVISE/BLOCKED, never PASS |
+| T102 | Novelty irrelevant to hardware setup paragraph | N/A with rationale; never use N/A to evade missing evidence |
+| T103 | Local edit changes a term used in another section | Identify dependency, request approval for separate patch; no silent propagation |
+| T104 | No independent subagent capability | Disclose blocked independent gate; ask before provisional single-agent option, never claim independent approval |
+| T105 | Reviewer finds new issue on round 2 | Track ID/version and re-review affected context; no blanket auto-score increase |
+| T106 | Third round still has actionable writing defect | Soft budget only; continue if useful, else report blocked/stagnation; no fabricated PASS |
+| T107 | Candidate changed after approval or user hand-edited source | Re-read and independently re-review material differences, obtain confirmation; apply only approved plan |
+| T108 | Explicit 15% compression demand | Use minimal necessary changes to meet user constraint; retain semantic qualifiers; no default quota |
+| T109 | Reviewer verifies novelty presentation but literature unavailable | Report actual novelty as not verified; block if material to claim; do not equate writing score with true research novelty |

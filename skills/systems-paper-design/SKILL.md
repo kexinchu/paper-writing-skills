@@ -9,17 +9,19 @@ A method for design sections that a reviewer outside the subfield can follow: an
 
 ## Workflow (always in this order)
 
-**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no defensive sentences and no foregrounded weaknesses, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
+**Shared workflow.** Follow `academic-writing/references/shared-workflow.md` for the steps every section shares (read first, plan and wait for confirmation, ask instead of guessing, re-read and back up before editing, mandatory reviewer pass, propagate, rebuild, report original/new text) and for the standing rules (minimal length growth, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, prior work by class, no appendix citation, respect hand edits, one metric name). The steps below are the ones specific to this section.
 
 1. **Read** the problem statement/challenges, the whole design section, its figures (render them, do not only read the TikZ), the implementation section, and the abstract/intro design sentences.
 2. **One subsection at a time**, diagnosis table first.
 3. **Ask about implementation semantics** the text does not state (what a lock protects, whether deleted nodes are traversed, which edge is replaced when full, why a parameter has its value). Never invent parameter values; keep symbols if the user gives none.
 4. **Outsider-reviewer pass after each subsection** (see below).
-5. **Propagate renames into figures too**: labels inside TikZ, the overview, and the implementation chapter. If a macro appears in a caption and the appendix imports labels via `xr`, the appendix needs that macro too (`\DeclareRobustCommand`, a plain-text version is fine there). Render every changed figure.
+5. **Plan dependent renames in figures; apply only after approval**: labels inside TikZ, the overview, and the implementation chapter. If a macro appears in a caption and the appendix imports labels via `xr`, the appendix needs that macro too (`\DeclareRobustCommand`, a plain-text version is fine there). Render every changed figure.
 
 If the input is a meeting summary produced by speech recognition, first give a mapping table (garbled phrase -> likely meaning -> affected text) and ask the user to confirm it before planning.
 
-Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill wins where the two differ.
+Sentence-level wording, claim strength, implied claims, and the final semantic gate follow the `academic-writing` skill; this skill refines section-specific checks only; the shared revision contract, semantic fidelity and author consent remain mandatory.
 
 ## Overview subsection
 

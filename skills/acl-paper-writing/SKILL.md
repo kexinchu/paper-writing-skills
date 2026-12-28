@@ -22,15 +22,17 @@ The exemplars are a diagnostic study and an experiment series, and the storyline
 
 ## Workflow
 
+**Mandatory revision contract.** Apply `academic-writing/references/shared-workflow.md`, `minimal-revision.md`, `multi-agent-workflow.md`, and `quality-rubric.md` (all in the academic-writing references directory). Every draft/revision uses an independent Writer and Reviewer with a per-unit >=8 gate on all applicable dimensions and exact bilingual patch plan, then author confirmation. Section-specific instructions below are diagnostic for existing text; keep adequate spans and use the smallest justified edit. Never expand editing scope or bypass the independent quality gate. If new premises/structure need author approval, ask before proceeding; do not require a fresh outline for a mature local revision.
+
 Follow `academic-writing/references/shared-workflow.md` (baseline first, plan and wait for confirmation, back up, reviewer pass, propagate, rebuild, report original/new text), with the overrides below. Steps specific to this skill:
 
 1. **Check the venue rules.** Open the current ARR call and formatting page; limits change between cycles. `references/venue-rules.md` records what they said and when.
 2. **Extract the storyline** from the current text without improving it: the question, the hypothesis, the critical comparison, the findings in order, the implication. If one is missing, report it before planning any prose.
-3. **Build the page budget** from the compiled PDF: pages per section, floats per page, and where the conclusion ends. Compare it with "Page budget".
-4. **Choose the skeleton** (diagnostic or experiment series) and map every current subsection to a slot, a merge, the appendix, or deletion.
-5. **Write the heading outline**: all section titles and run-in heads, with result heads as claims where the result fits one line. Get it confirmed before rewriting paragraphs, because it is cheap to change and fixes the argument.
-6. **Build the argument before the prose.** Write one question chain per result subsection and one evidence table for the paper (`references/argument.md`). Get the chains confirmed.
-7. **Rewrite section by section** in this order: results, method, introduction, abstract, conclusion. The introduction can only promise what the results section delivers.
+3. **Build the page budget when length/layout is in scope** from the compiled PDF: pages per section, floats per page, and where the conclusion ends. Compare it with "Page budget".
+4. **For new or authorized structural work only, choose the skeleton** (diagnostic or experiment series) and map subsections to slots. For a local revision, preserve the existing skeleton.
+5. **For proposed structural changes only, write the heading outline**: all section titles and run-in heads, with result heads as claims where the result fits one line. Get it confirmed before rewriting paragraphs, because it is cheap to change and fixes the argument.
+6. **Build the argument before the prose.** For new or changed reasoning, write affected question chains and evidence mappings (`references/argument.md`) and get them confirmed. For local editing, reconstruct existing reasoning without requiring a new outline.
+7. **For authorized new drafting or structural revision**, work section by section in this order: results, method, introduction, abstract, conclusion. For an existing stable paper, repair only identified defects in the requested scope; check related sections without rewriting them. The introduction can only promise what the results section delivers.
 8. **Run the reviewer pass** of `academic-writing/references/reviewer-pass.md` with the ACL reader below, then the checklist at the end of this file.
 
 ### The ACL reader
@@ -39,7 +41,7 @@ Replace the reviewer described in the shared pass with this one: an NLP research
 
 The citation, deletion, and number checks also come from `academic-writing`. Follow them there; do not copy them here.
 
-### Overrides of the shared rules
+### Venue-specific overrides (do not override the mandatory revision contract)
 
 - **Limitations are required [venue].** The shared rule against pointing at weaknesses does not apply to that section. It still applies elsewhere, except that a result that contradicts the paper's claim stays in the main text.
 - **Appendix pointers are allowed [survey 27/30].** Point to it for extra detail only. The main text must stand alone, since reviewers need not read the appendix [venue].
@@ -71,7 +73,7 @@ A reviewer reads once, quickly, often in a second language. Text that has to be 
 - **One idea per sentence**, usually under 25-30 words, subject and verb close together. Use the same word for the same thing every time.
 - **At most one new term per paragraph**, each explained in plain words first. If a term is used fewer than three times, use the plain words.
 - **Say what a number means** in the same sentence or the next.
-- **Read-back test.** After each paragraph, a reader outside the subfield states its point in one sentence. If they cannot, or give a different point, rewrite the paragraph.
+- **Read-back test.** After each paragraph, a reader outside the subfield states its point in one sentence. If they cannot, or give a different point, diagnose the specific gap and make the smallest sufficient repair; restructure the paragraph only when local fixes cannot resolve it.
 
 ## Novelty
 
