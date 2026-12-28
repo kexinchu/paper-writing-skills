@@ -1,0 +1,17 @@
+# Lexical precision: words are technical claims
+
+Prefer familiar, field-standard, concrete terms and verbs whose meaning matches the actual mechanism, metric and evidence. Do not synonymize canonical technical terms for variety. Do not mechanically replace ordinary words with formal ones; select the word that expresses the intended semantics. Academic register and natural language preferences are subordinate to correctness and author-approved terminology.
+
+## Risk-based audit
+For new or materially changed technical wording, check:
+- Entity/operation: reuse vs share vs retain vs cache vs replicate vs deduplicate; these differ in access, lifetime, computation and storage. Do not imply shared address space or state equivalence merely because something is reused.
+- Metric: latency vs execution time vs throughput; memory footprint vs allocated bytes vs copy volume; mean vs median vs tail. Preserve units, denominator, baseline, scope, and direction.
+- Strength: reduce vs eliminate; can vs does; prevent vs mitigate; bound vs estimate; guarantee vs observation. "Only", "all", "always", "never", "first", "optimal", and "significant" need corresponding support; "significant" need not mean statistically significant in every context, but do not imply a test that was not performed. Do not convert a hypothesis or capability into a measured effect.
+- Relation: "because", "leads to", "therefore", "enables", "is associated with", "suggests", "demonstrates", "proves" have different causal/inferential implications. Match the evidence and preserve negation and qualifiers. A conjunction or transition is not evidence.
+- Vague abstractions: overhead, bottleneck, adaptive, fine-grained, lightweight, efficient: establish which resource, operation, metric, granularity or condition if needed and available. If already defined in context, keep the concise term; do not expand every occurrence.
+- Field usage and collocation: distinguish protocol, abstraction, policy, mechanism, algorithm, implementation and guarantee. New technical names should express actual behavior without conflating categories. Check spelling, article, agreement, and modifiers/negation for alternative readings.
+
+## Lexical contract (selective)
+For a high-risk term or requested replacement, record term -> intended referent/action -> what it does *not* imply -> evidence/definition -> approved term. A multi-round project glossary may serve as the registry. For each changed word requiring justification, state exactly which ambiguity or false implication is corrected. Preserve an existing word if accurate. If evidence or the author's intended meaning is missing, ask; do not substitute a different architecture or use a stronger phrase to sound scientific.
+
+Reviewer performs G3 on every changed high-risk term and material existing ambiguity within scope: compare intended proposition with interpretations a knowledgeable reader can infer. PASS if claims and term identity are preserved and precise; FAIL for concrete ambiguity, unsupported quantifier, causal or technical drift; BLOCKED if material meaning cannot be verified. N/A only when no relevant technical language is present. Optional tone/word preferences do not trigger change or failure. Apply existing language-style rules contextually, not as an absolute ban list. See [OSDI exemplars](osdi-writing-exemplars.md) for how technically meaningful distinctions support a research claim.

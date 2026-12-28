@@ -14,6 +14,9 @@ Use natural technical English: direct, unembellished, precise. Prefer 'use' over
 - Prefer readable sentences, not a fixed word count. Split only when the relation stays clear.
 - Avoid promotional and generic AI prose: sweeping opening claims, stacked adjectives, redundant conclusions, formulaic 'despite recent advances' openings. Such phrases are not automatically errors.
 
+## Technical lexical semantics
+Run [lexical precision](lexical-precision.md) for changed high-risk wording and material ambiguity. Select vocabulary based on the actual operation, metric, scope, causal implication and evidence. The following register examples are contextual alternatives, not unconditional replacements; do not mechanically formalize a precise or domain-standard word. Do not replace canonical terms merely to avoid repetition, or introduce stronger technical claims.
+
 ## Ambiguity and register
 - **One reading only.** Reread each sentence for a second parse: a pronoun or "this/that/it" with two candidate antecedents, "this input" after a new noun has intervened, a modifier that can attach to two nouns, "only" in a position that changes scope, a negation whose scope is unclear, "A or B and C", "by resuming X rather than restarting it and connecting Y" (write "and by connecting Y"). Also flag an ordinary word that is a paper term with another meaning ("feedback from searches" when "feedback admission" is a mode), and a word used to criticize prior work that the text then applies to its own method ("rather than periodic ... periodically removes"). Rewrite until one reading remains; repeat the noun instead of a pronoun when needed. A determiner such as "such a hit" or "this attack" needs the noun itself earlier, not only a paraphrase ("a request that reuses cached text" does not introduce "hit").
 - **No colloquial wording.** See "Academic register" below.

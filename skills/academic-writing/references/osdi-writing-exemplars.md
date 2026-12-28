@@ -1,0 +1,22 @@
+# OSDI best-paper writing exemplars (targeted comparison)
+
+Both papers received the OSDI 2023 Best Paper award, confirmed in the linked USENIX proceedings pages. The observations below are our writing analysis of selected original-paper passages, not a survey, universal venue rule, empirical writing-quality evaluation, or independent verification of the technical results. Consult these examples only to calibrate insight, argument completeness, and lexical precision. The paper titles, defined technical terms and formulas are identifiers; the analysis uses paraphrase.
+
+## Ensō — Sadok et al., OSDI 2023
+- [Official paper page and award](https://www.usenix.org/conference/osdi23/presentation/sadok)
+- [PDF, abstract and §1 (printed pp. 1005–1006)](https://www.usenix.org/system/files/osdi23-sadok.pdf#page=2); [§2–§3 transition (printed p. 1008)](https://www.usenix.org/system/files/osdi23-sadok.pdf#page=5).
+- **G1 (insight):** changing NIC offloads and software batching clash with a packet-boundary abstraction designed earlier. This is the structural constraint, not a generic overhead complaint. The proposed abstraction exchanges varying-size data rather than insisting on packet-sized buffers.
+- **G2 (links):** multi-packet operations can require splitting/recombining; packet batches may be noncontiguous; per-packet descriptors consume transfer bandwidth. Those distinct mechanisms explain the resulting limitations. Section 3 identifies the data ring, and §1 acknowledges synchronization/cache-invalidation and notification costs rather than assuming a new interface solves them automatically.
+- **G3 (terms):** descriptor vs. actual data, packet buffer vs. stream, and metadata vs. payload are distinct system objects. Replacing them with "buffer optimization" would hide the architectural contribution.
+- **Negative control (synthetic):** "Applications batch packets. Therefore our streaming interface reduces all communication costs." Fail: no link to contiguity/metadata costs, unsupported "all", and no distinguishing abstraction. Minimal repair uses only the supported mechanism and scopes the outcome; do not invent results. A correct procedure-only description need not restate the insight.
+
+## Scalene — Berger, Stern, Pizzorno, OSDI 2023
+- [Official paper page and award](https://www.usenix.org/conference/osdi23/presentation/berger)
+- [PDF, abstract and §1 (printed pp. 51–52)](https://www.usenix.org/system/files/osdi23-berger.pdf#page=2); [§2.1–2.2 and Fig. 3 (printed pp. 53–54)](https://www.usenix.org/system/files/osdi23-berger.pdf#page=4); [§3.5 (printed p. 56)](https://www.usenix.org/system/files/osdi23-berger.pdf#page=7).
+- **G1 (insight):** a Python-specific profiler should distinguish where time and memory arise so that optimization is actionable. In §2, delayed signal delivery is used as information, rather than just treated as a sampling problem.
+- **G2 (links):** under the stated virtual-time, main-thread timing model, the interpreter delays delivery while native code executes. For observed interval T and timer quantum q, the method attributes q to interpreter execution and T−q to native execution. §2.2 addresses subthreads separately. The inference is bounded by the paper's timing assumptions; do not universalize.
+- **G3 (terms):** Python vs native time distinguishes where execution runs; copy volume identifies copying activity, not CPU time or allocated footprint. Retaining the technical names preserves the contribution.
+- **Negative control (synthetic):** "Python delays timer signals. Therefore Scalene perfectly profiles all threads." Fail: omits the meaning of the delay and the attribution rule, overstates guarantee, extends main-thread mechanism to subthreads. Restore only the established links and scope, or report a gap.
+
+## Transferable calibration
+The cases support checking whether real mechanism-level insight is visible, whether a material premise is available when needed, and whether the labels preserve distinctions. They do not show that every section needs an insight, that every argument follows one order, or that formal vocabulary is inherently better. In fact, Scalene's introduction uses an informal rhetorical phrase; a fixed ban list is not an OSDI requirement. Keep accurate prose and genre-specific structure. Add tests with corrupted *synthetic* variants and intact controls rather than copying award papers into a draft. Evidence that a selected passage illustrates a principle is not proof that the principle improves acceptance or model performance.

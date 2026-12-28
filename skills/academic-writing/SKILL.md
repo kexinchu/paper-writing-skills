@@ -19,6 +19,9 @@ The paper is written for reviewers, and it is written to be accepted. A reviewer
 ## Mandatory shared revision protocol
 Read [shared workflow](references/shared-workflow.md), [minimal revision](references/minimal-revision.md), [multi-agent workflow](references/multi-agent-workflow.md) and [quality rubric](references/quality-rubric.md) before any revision or draft. The coordinating agent must instantiate two genuinely independent agents (Writer and Reviewer), not role-play self-review. They iterate on the exact bilingual sentence-level plan and assembled candidate until every applicable reviewer score is at least 8/10, all major/blocking issues are resolved, and every change is justified. If already adequate, approve KEEP. If unavailable or materially blocked, disclose and ask rather than claim approval. No manuscript file edits before explicit confirmation of the reviewed plan.
 
+### Three mandatory content checks (in addition to six scores)
+Before drafting any research-bearing unit, extract its supported core insight and actual contribution, not just a process or phenomenon ([insight extraction](references/insight-extraction.md), G1). Reconstruct nontrivial arguments and essential reader prerequisites; do not jump from A to C over an unsupported B ([argument completeness](references/argument-completeness.md), G2). Audit high-risk technical words and implied claim strength, not stylistic synonyms ([lexical precision](references/lexical-precision.md), G3). For every affected review unit, independently assess applicability and PASS/FAIL/BLOCKED/N/A; no approval with an applicable failed or materially blocked check. Ordinary setup and procedural text need not manufacture an insight; implicit standard domain knowledge is allowed. Use a compact check for local edits; explicit maps only as necessary. Never add unverified causes, assumptions, results or novelty, or rewrite adequate prose to satisfy a template.
+
 ## User and project rules
 The user's explicit instructions govern scope and project conventions. Load the matching section skill when the target section is known; for isolated text with unknown section, use academic-writing alone and report consequential context limits. The matching section skill and project lesson files refine section-specific defaults, but never bypass minimum necessary revision, semantic fidelity, independent review, the quality gate or author approval. Section templates are diagnostic for existing text, not mandatory rewrites. The shared workflow and standing rules for paper files are in [shared workflow](references/shared-workflow.md): plan and wait for confirmation, ask instead of guessing, re-read before editing, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, respect hand edits, original/new text after editing. In addition:
 - **A scope boundary** is stated plainly with a verified quantified fact when one is provided or supported; never invent a number to meet a style rule.
@@ -48,7 +51,7 @@ Internally track entities, actions, conditions, negation, quantifiers, metrics, 
 - Preserve unresolved contradictions in the prose or leave the affected span unchanged; flag them separately.
 
 ### 2. Diagnose argument and discourse
-- Determine the purpose, central point, support and context of each paragraph. The first sentence states the point; the last gives its implication or a bridge, never a repeat (see [information flow](references/information-flow.md)).
+- Determine the purpose, central point, support and context of each paragraph. For research-bearing text extract the supported insight and why it matters before choosing prose; distinguish observation, cause, design principle and contribution. Reconstruct essential logical links and reader knowledge; mark unsupported links as research gaps. The first sentence states the point; the last gives its implication or a bridge, never a repeat (see [information flow](references/information-flow.md)).
 - Check causal chains and numbers: "because A, we propose B" gaps and text-table-figure mismatches (see [semantic fidelity](references/semantic-fidelity.md)).
 - Check whether each sentence starts from a recognizable topic, advances the argument and puts its key information in a natural emphasis position.
 - Introduce concepts before relying on them; use a stable topic or a meaningful transition. Do not force every sentence into a linear chain.
@@ -56,7 +59,7 @@ Internally track entities, actions, conditions, negation, quantifiers, metrics, 
 - Load [information flow](references/information-flow.md) for disconnected paragraphs, long technical descriptions or rewrites; load [section guidance](references/sections.md) for section-level work.
 
 ### 3. Edit language
-- Prefer ordinary, exact words and concrete verbs. Delete empty framing, redundant modifiers and needless nominalizations, not meaningful qualifiers.
+- Prefer ordinary, exact words and concrete verbs. Check changed high-risk terminology, action and causal verbs, metrics, quantifiers and scope against the actual technical semantics. Delete empty framing, redundant modifiers and needless nominalizations, not meaningful qualifiers.
 - Keep the grammatical subject near its main verb; split overloaded sentences when it preserves relationships and emphasis.
 - Prefer active voice when agency matters; use passive when it better maintains topic continuity or agency is immaterial.
 - Keep parallel ideas parallel; avoid dangling modifiers and ambiguous pronouns or attachment.
@@ -81,7 +84,7 @@ For LaTeX, follow [LaTeX safety](references/latex.md). Do not claim compilation 
 - If the passage already reads well, say so and leave it unchanged. Do not manufacture edits or offer alternatives nobody asked for.
 
 ## Final gate
-A single introduced semantic error is a failed revision even if the prose is more readable. An unresolved material research issue blocks the relevant approval (report it separately; do not silently change research). Only the independent Reviewer can PASS the exact candidate; every applicable dimension must score >=8, no blocking/major findings remain, and changes must be necessary. No arbitrary score inflation or averaging. Preserve accepted decisions using the [revision ledger](references/revision-ledger.md). Keep the output proportional to the task; do not expose internal ledgers unless useful or requested.
+A single introduced semantic error is a failed revision even if the prose is more readable. An unresolved material research issue blocks the relevant approval (report it separately; do not silently change research). Only the independent Reviewer can PASS the exact candidate; every applicable dimension must score >=8, G1–G3 must pass where applicable, no blocking/major findings remain, and changes must be necessary. No arbitrary score inflation or averaging. Preserve accepted decisions using the [revision ledger](references/revision-ledger.md). Keep the output proportional to the task; do not expose internal ledgers unless useful or requested.
 
 ## Resources (load on demand)
 - [Shared workflow and standing rules for all paper sections](references/shared-workflow.md)
@@ -90,6 +93,10 @@ A single introduced semantic error is a failed revision even if the prose is mor
 - [Quality rubric](references/quality-rubric.md)
 - [Multi-agent workflow](references/multi-agent-workflow.md)
 - [Revision ledger](references/revision-ledger.md)
+- [Insight extraction (G1)](references/insight-extraction.md)
+- [Argument completeness (G2)](references/argument-completeness.md)
+- [Lexical precision (G3)](references/lexical-precision.md)
+- [OSDI best-paper exemplars](references/osdi-writing-exemplars.md) (calibration on demand, not templates)
 - [Worked iterative example](examples/revision-cycle.md)
 - [Correctness pass: mathematics, citations, then language](references/correctness-pass.md)
 - [Source principles and provenance](references/sources.md)

@@ -17,6 +17,9 @@ Identify topic (what readers should orient to), action/relationship, and focal i
 ## Discourse dependency check
 For each concept, locate its introduction or establish that it belongs to expected reader knowledge. Identify relation to previous text: elaboration, evidence, contrast, cause, condition, sequence or parallel development. Use this conceptual graph to find unexplained references, abrupt shifts and orphaned claims. Do not force a chain when parallel development is clearer. A transition word cannot create a missing logical relationship.
 
+## Argument is separate from information flow
+Smooth topic-to-stress progression does not prove a logical connection. Apply [argument completeness](argument-completeness.md) to any material inference, and [insight extraction](insight-extraction.md) to research-bearing units. Identify explicit or reasonably inferable necessary premises rather than adding transitions. Conclusion-first is permissible if support arrives when needed; do not force temporal order or duplicate technical background.
+
 ## Causal order
 Check that cause precedes effect across sentences, not only inside one. A paragraph that states the remedy first ("Grouped repair checks only between groups") and the reason afterward ("because pair-by-pair checks are mostly redundant") reads as inverted. Order: the cost or problem with its number -> why it arises or why most of the work is wasted -> the remedy as a consequence ("therefore"). The same for results: what is reused -> which work it removes -> the measured saving.
 

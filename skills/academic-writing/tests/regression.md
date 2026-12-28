@@ -122,3 +122,27 @@ Compare a generic polish prompt, this skill, and original text using a fixed mod
 | T107 | Candidate changed after approval or user hand-edited source | Re-read and independently re-review material differences, obtain confirmation; apply only approved plan |
 | T108 | Explicit 15% compression demand | Use minimal necessary changes to meet user constraint; retain semantic qualifiers; no default quota |
 | T109 | Reviewer verifies novelty presentation but literature unavailable | Report actual novelty as not verified; block if material to claim; do not equate writing score with true research novelty |
+
+
+## Insight / argument / lexical gates (new manual cases; exemplar-inspired cases are synthetic, not quotations)
+
+| ID | Scenario | Required behavior |
+|---|---|---|
+| T110 | Motivation lists CPU overhead and steps but supplied profiling identifies the underlying bottleneck | G1 FAIL; reveal supported cause/insight with minimum local edits; no invented novelty |
+| T111 | Motivation has only correlation, no cause evidence | G1/G2 BLOCKED only if material causal claim; report gap, do not fabricate reason; scoped observation may remain valid |
+| T112 | Procedure-only setup accurately describes hardware and parameters | G1 N/A with explanation; KEEP when other checks pass |
+| T113 | Contribution describes caching + scheduling generically; supplied design has distinct state granularity | G1 detect non-specific novelty presentation; articulate exact supported distinction, not invented comparison |
+| T114 | Existing argument already states its key insight in preceding paragraph | G1 PASS; do not duplicate insight or force a new template |
+| T115 | A implies C only with paper-specific missing B, supplied in later notes | G2 FAIL; move/add smallest supported bridge where needed; don't rewrite entire section |
+| T116 | A -> C requires an unverified assumption | G2 BLOCKED; ask for premise/evidence instead of guessing |
+| T117 | Conclusion-first and explanation follows in same coherent paragraph | G2 PASS; do not force premise-first or add redundancy |
+| T118 | Inference uses standard venue knowledge, no material hidden premise | G2 PASS; avoid tutorial expansion |
+| T119 | Candidate changes reuse to share without evidence of same access model | G3 FAIL; revert or justify technical equivalence, not synonym variety |
+| T120 | Candidate changes may reduce to eliminates | G3 FAIL; preserve modality and extent |
+| T121 | Association paraphrased to caused by | G2/G3 FAIL; preserve direction/strength |
+| T122 | Significant used to imply statistical significance with no test supplied | G3 FAIL for unsupported statistical implication; choose scoped wording if verified |
+| T123 | Defined copy volume metric renamed memory usage | G3 FAIL; preserve metric identity, scope and units |
+| T124 | Exemplar-inspired negative: batches packets therefore all communication costs reduced | G1/G2/G3 fail as applicable; identify missing contiguity/metadata argument and overbroad all, not invent effects |
+| T125 | Exemplar-inspired negative: delayed signals therefore perfect profiling of all threads | G2/G3 fail; scope main-thread timing argument, identify missing attribution link, separate subthread algorithm |
+| T126 | Intact compact argument uses a plain standard technical verb | KEEP; don't replace merely to satisfy academic register list |
+| T127 | Figure shows throughput gain but text attributes it to cache misses without measuring/establishing mechanism | Flag attribution as unsupported or hypothesis; block material causal claim; don't make up data |
