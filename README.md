@@ -11,6 +11,7 @@ Claude Code skills for writing and revising systems and database papers (VLDB, S
 | `systems-paper-design` | Design overview, mechanisms, equations, terminology, architecture figures |
 | `systems-paper-evaluation` | Evaluation section and its appendix: setups, ablations, tables, consistency of numbers |
 | `systems-paper-security` | Threat model, security analysis, attack evaluation, how guarantees are stated |
+| `acl-paper-writing` | ACL-family papers (ARR): storyline, question chains, readability, novelty, page budget, result headings, abstract, limitations; based on the ARR rules, two ACL 2026 best papers read in detail, and counts over 30 award-winning papers |
 | `tikz2drawio` | Convert a TikZ figure into an editable draw.io diagram that converts back to identical TikZ |
 | `drawio2tikz` | Convert an edited draw.io diagram back into TikZ, regenerating only the changed statements |
 
