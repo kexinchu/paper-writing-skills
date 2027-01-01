@@ -22,6 +22,8 @@ Read [shared workflow](references/shared-workflow.md), [minimal revision](refere
 ### Three mandatory content checks (in addition to six scores)
 Before drafting any research-bearing unit, extract its supported core insight and actual contribution, not just a process or phenomenon ([insight extraction](references/insight-extraction.md), G1). Reconstruct nontrivial arguments and essential reader prerequisites; do not jump from A to C over an unsupported B ([argument completeness](references/argument-completeness.md), G2). Audit high-risk technical words and implied claim strength, not stylistic synonyms ([lexical precision](references/lexical-precision.md), G3). For every affected review unit, independently assess applicability and PASS/FAIL/BLOCKED/N/A; no approval with an applicable failed or materially blocked check. Ordinary setup and procedural text need not manufacture an insight; implicit standard domain knowledge is allowed. Use a compact check for local edits; explicit maps only as necessary. Never add unverified causes, assumptions, results or novelty, or rewrite adequate prose to satisfy a template.
 
+For section-level research framing, read [research storyline and reader reconstruction](references/research-storyline.md). Separate the existing practice and its rationale, changed conditions, supported insight, design principle and system instantiation where applicable; use reader-question dependencies across observations and progressive disclosure. Reviewer independently reconstructs the argument before seeing Writer reasons. Apply this through existing G1/G2/G3, not a new template or gate; preserve local-edit scope.
+
 ## User and project rules
 The user's explicit instructions govern scope and project conventions. Load the matching section skill when the target section is known; for isolated text with unknown section, use academic-writing alone and report consequential context limits. The matching section skill and project lesson files refine section-specific defaults, but never bypass minimum necessary revision, semantic fidelity, independent review, the quality gate or author approval. Section templates are diagnostic for existing text, not mandatory rewrites. The shared workflow and standing rules for paper files are in [shared workflow](references/shared-workflow.md): plan and wait for confirmation, ask instead of guessing, re-read before editing, no gratuitous defensive sentences; preserve material limitations, no explanatory parentheses, respect hand edits, original/new text after editing. In addition:
 - **A scope boundary** is stated plainly with a verified quantified fact when one is provided or supported; never invent a number to meet a style rule.
@@ -96,6 +98,7 @@ A single introduced semantic error is a failed revision even if the prose is mor
 - [Insight extraction (G1)](references/insight-extraction.md)
 - [Argument completeness (G2)](references/argument-completeness.md)
 - [Lexical precision (G3)](references/lexical-precision.md)
+- [Research storyline, reader reconstruction and operating regimes](references/research-storyline.md)
 - [OSDI best-paper exemplars](references/osdi-writing-exemplars.md) (calibration on demand, not templates)
 - [Worked iterative example](examples/revision-cycle.md)
 - [Correctness pass: mathematics, citations, then language](references/correctness-pass.md)

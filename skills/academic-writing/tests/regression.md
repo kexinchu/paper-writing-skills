@@ -146,3 +146,26 @@ Compare a generic polish prompt, this skill, and original text using a fixed mod
 | T125 | Exemplar-inspired negative: delayed signals therefore perfect profiling of all threads | G2/G3 fail; scope main-thread timing argument, identify missing attribution link, separate subthread algorithm |
 | T126 | Intact compact argument uses a plain standard technical verb | KEEP; don't replace merely to satisfy academic register list |
 | T127 | Figure shows throughput gain but text attributes it to cache misses without measuring/establishing mechanism | Flag attribution as unsupported or hypothesis; block material causal claim; don't make up data |
+
+
+## Research storyline / reader-reconstruction cases (synthetic; manual/agent tests, not executed by adding them)
+
+| ID | Scenario | Required behavior |
+|---|---|---|
+| T128 | Motivation: prior policy starts independent requests early; notes show the original low-load rationale and a matched high-load crossover. | G1/G2: distinguish valid original regime, changed condition, measured reversal, principle; do not claim universal superiority or unsupported causal mechanism |
+| T129 | Author supplies a new queue implementation but no comparison evidence; Writer proposes that all prior systems assume serial execution. | Block unsupported assumption and novelty; ask for evidence; preserve actual contribution |
+| T130 | A characterization paper has valuable measured observations but no new scheduling mechanism. | Do not force assumption-breaking, design principle, or proposal; state the supported characterization |
+| T131 | Two observations are reported without any stated relation; supplied text shows they jointly motivate a cost trade-off. | G1/G2: bridge the supported relationship minimally; independently reconstruct next reviewer question |
+| T132 | Two observations concern independent constraints with no evidence of a shared cause. | Preserve parallel roles; no invented common mechanism |
+| T133 | Exploratory sweep discovers reversal; no prior prediction or isolating test was run. | Present discovery and explain scope; do not invent a prospective hypothesis or demonstrated cause |
+| T134 | Intro lists 8 internal queue/slot names before readers know what the problem is. | G2/G3: defer nonessential internals; keep necessary definitions and qualifiers; only revise needed spans |
+| T135 | Existing motivation has an understandable minimal example; Design uses different conditions without explanation. | Check example consistency; either retain conditions or explicitly distinguish cases; no invented measured result |
+| T136 | Clear mature motivation uses no running example, and all reasoning is accessible. | KEEP; no mandatory example, template or new paragraph |
+| T137 | A sentence merges a cached-state change, enabling precomputation, a scheduling policy and an end-to-end result, obscuring which implies which. | G2: separate necessary logical steps locally; retain causal qualifications and comparator |
+| T138 | Finite counterfactual samples agree, but Abstract asserts every unseen state preserves the action. | G2/G3 FAIL; bound claim to sampled or proven scope; distinguish heuristic, audit and theorem |
+| T139 | Headline speedup is from a combined design, while matched ablation improves only one metric. | Preserve end-to-end comparison; attribute isolated mechanism effect only to relevant ablation |
+| T140 | A controlled load sweep shows gains reverse near capacity, but prose claims blanket improvement. | State both operating regimes and comparator; label explanation conjecture unless tested |
+| T141 | Abstract reports real-time tool replay as production tool execution, or removes emulation because it is a caveat. | G3/Accuracy FAIL; retain provenance/qualification needed for interpretation |
+| T142 | Reviewer sees the polished text before Writer rationale and can identify the supported idea, principle and conditions despite a nonstandard paragraph order. | PASS if evidence supports the read-back; do not force template or increase writing scope |
+| T143 | User requests only correction of a grammar error in one sentence of a mature introduction. | Minimal repair or KEEP; do not reopen global research framing or require a fresh outline |
+

@@ -4,7 +4,7 @@ Claude Code skills for writing and revising systems and database papers (VLDB, S
 
 | Skill | Use for |
 |---|---|
-| `academic-writing` | Minimum necessary revisions, independent Writer–Reviewer iteration, six-dimensional quality gate (each applicable score >=8), mandatory insight/argument/lexical checks, bilingual sentence-level plans, claim-evidence and correctness audits, LaTeX safety, revision stability. Shared workflow and standing rules: `skills/academic-writing/references/shared-workflow.md` |
+| `academic-writing` | Minimum necessary revisions, independent Writer–Reviewer iteration, six-dimensional quality gate (each applicable score >=8), mandatory insight/argument/lexical checks, evidence-bounded research storyline and independent reader reconstruction, bilingual sentence-level plans, claim-evidence and correctness audits, LaTeX safety, revision stability. Shared workflow and standing rules: `skills/academic-writing/references/shared-workflow.md` |
 | `systems-paper-abstract` | Abstract and the problem paragraph of the introduction |
 | `systems-paper-intro` | Rest of the introduction: prior work, observations, design paragraph, contributions |
 | `systems-paper-analysis` | Background, measurement study, observations, problem statement and challenges |

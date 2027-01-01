@@ -1,6 +1,6 @@
 # Lexical precision: words are technical claims
 
-Prefer familiar, field-standard, concrete terms and verbs whose meaning matches the actual mechanism, metric and evidence. Do not synonymize canonical technical terms for variety. Do not mechanically replace ordinary words with formal ones; select the word that expresses the intended semantics. Academic register and natural language preferences are subordinate to correctness and author-approved terminology.
+Prefer familiar, field-standard, concrete terms and verbs whose meaning matches the actual mechanism, metric and evidence. Do not synonymize canonical technical terms for variety. Do not mechanically replace ordinary words with formal ones; select the word that expresses the intended semantics. Academic register and natural language preferences are subordinate to correctness and author-approved terminology. Use an intuitive name only for a distinct, precisely defined object or state; a memorable metaphor or plain-language insight is not permission to weaken the technical definition. Preserve the distinction between a finite sample, a heuristic prediction, an audited subset and the population or event covered by a formal guarantee.
 
 ## Risk-based audit
 For new or materially changed technical wording, check:
