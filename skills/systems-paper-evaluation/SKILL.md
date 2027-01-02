@@ -45,6 +45,7 @@ Sentence-level wording, claim strength, and the final semantic gate follow the `
 - **Offline studies.** State the policies compared, where ground truth comes from, the x and y axes, and the operating point (e.g., "the smallest efSearch that reaches recall 90\%").
 - Follow the paper's banned-term list and one term per concept.
 - **Favorable framing without hiding.** Lead each paragraph with what the result shows for the system; a baseline's or the system's weaker number appears where the comparison requires it, plainly, and is not repeated or explained at length.
+- **Two-tier fair evidence and proactive cost disclosure.** Separate controlled equal-resource or equal-read mechanism validation from end-to-end system comparisons, and report key resource overhead (memory footprint, extra workers, CPU cost) transparently alongside headline gains rather than hiding it or burying it in defensive caveats.
 
 ## Evidence provenance (every result says how it was produced)
 

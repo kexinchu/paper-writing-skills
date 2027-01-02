@@ -35,7 +35,15 @@ Reviewer first reads the original and candidate in context without Writer ration
 4. Why the principle follows, how the mechanisms implement it, and what those mechanisms contribute.
 5. The evidence, assumptions, scope, and important operating limits.
 
-Compare this read-back with the manuscript and available evidence. Diagnose exact spans where an essential link is absent, terms arrive too early, observations fail to connect, or evidence is mistaken for proof. Map to existing G1/G2/G3 and six scores, with minimal patch or research blocker. A reader may correctly reconstruct an argument with another narrative order; do not reject for style, force a fresh outline after every edit, require every item in a single paragraph, or add content already supplied in context. Good read-back is a comprehension test, not a substitute for proof, actual novelty verification or experimental validation.
+Compare this read-back with the manuscript and available evidence. Diagnose exact spans where an essential link is absent, terms arrive too early, observations fail to connect, or evidence is mistaken for proof. Map to existing G1/G2/G3 and nine scores, with minimal patch or research blocker. A reader may correctly reconstruct an argument with another narrative order; do not reject for style, force a fresh outline after every edit, require every item in a single paragraph, or add content already supplied in context. Good read-back is a comprehension test, not a substitute for proof, actual novelty verification or experimental validation.
+
+## Pre-writing architecture checklist (whole-paper framing)
+Before drafting or restructuring a full paper, verify five structural questions (diagnostic aids, not mandatory prose templates):
+- **Structural decoupling:** Which two dimensions did prior work couple together, and what new execution or abstraction boundary appears once they are separated?
+- **Paradigm-exclusive leverage:** For the headline optimization, why can the strongest baseline not capture the same gain if the technique is bolted onto it directly?
+- **2x2 positioning before prose:** Can prior work classes (including concurrent preprints) and this system be placed in a clean two-axis design space where moving from an adjacent cell hits a concrete wall?
+- **Explicit failure regime:** Under which operating regime (low concurrency, small/large scale, hardware limit) does this design degrade or lose to a baseline, and where is that boundary stated plainly?
+- **Three-pass skeleton test:** Reading only the abstract, figures/tables, section headings, and the first sentence of each paragraph, can a venue reviewer reconstruct the complete causal story in three minutes?
 
 ## Synthetic calibration examples (not manuscript excerpts or measured results)
 - **A mechanism list:** "We use a queue, coalescing, and worker threads." If the notes establish that software dispatch is costly for tiny independent requests, state that dispatch granularity matters, then explain how aggregating independent requests amortizes dispatch. If notes only list operations, flag absent research evidence; do not claim batching solves contention.

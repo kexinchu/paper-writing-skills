@@ -112,7 +112,7 @@ Compare a generic polish prompt, this skill, and original text using a fixed mod
 | T97 | Author rejected alternative wording in prior round | Retain current version unless meaningful new evidence; no style oscillation |
 | T98 | Reviewer asks for a purely stylistic replacement | Writer may disagree with evidence; Reviewer must not require optional preference |
 | T99 | Missing material experiment evidence | BLOCKED, no artificial score or invented fact; ask author |
-| T100 | All six applicable scores >=8, no material defects | Stop; do not chase 10/10 |
+| T100 | All nine applicable scores >=8, no material defects | Stop; do not chase 10/10 |
 | T101 | Average 8.7 but Technical Soundness 5 | REVISE/BLOCKED, never PASS |
 | T102 | Novelty irrelevant to hardware setup paragraph | N/A with rationale; never use N/A to evade missing evidence |
 | T103 | Local edit changes a term used in another section | Identify dependency, request approval for separate patch; no silent propagation |

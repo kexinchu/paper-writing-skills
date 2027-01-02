@@ -35,6 +35,7 @@ Sentence-level wording, claim strength, implied claims, and the final semantic g
 4. **Evidence tests the mechanism.** Besides the headline metric, one piece of evidence tests the mechanism itself, reported as the same quantity for every key option, with every group and ratio defined.
 5. **Facts once, by role.** Shared experiment facts live in the measurement setup; every query or data set is named by its role and used under that name everywhere.
 6. **Length serves the argument.** Report the page impact of every change, but never cut a step of the argument, a definition, or a reason to save lines. Cut repetition, setup details that belong in the setup, and sentences that answer no question.
+7. **Controlled variables and regime crossover (no strawman pain points).** Never manufacture a motivation bottleneck using an unfair strawman (such as single-query under-utilization or coarse-grained read amplification). Hold confounding variables fixed (e.g., equal reads, fixed resources), acknowledge the operating regime where existing practice works, locate the exact crossover where it breaks down, and derive the design challenges directly from that breakdown.
 
 ## Question chain
 

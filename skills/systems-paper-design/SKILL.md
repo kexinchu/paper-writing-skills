@@ -27,7 +27,7 @@ Sentence-level wording, claim strength, implied claims, and the final semantic g
 
 ## Overview subsection
 
-For a section-level overview, map supported insight -> design principle -> design question or challenge -> mechanism -> cost/invariant. A component list cannot explain why this architecture follows from the insight. Use a running example already introduced in the motivation when it helps; keep the same factual setup and terminology, and introduce queues, buffers, thresholds and other internal details at the point they answer a concrete design question. A conceptual illustration is not an implementing algorithm or measured result. Keep formal semantics precise even when intuitive language helps.
+For a section-level overview, map supported insight -> design principle -> design question or challenge -> mechanism -> cost/invariant. A component list cannot explain why this architecture follows from the insight. Apply the **boundary-unlocked causal chain** test: identify the 1–2 core system boundaries or invariants and state explicitly which downstream optimizations they structurally unlock that prior paradigms cannot achieve. Use a running example already introduced in the motivation when it helps; keep the same factual setup and terminology, and introduce queues, buffers, thresholds and other internal details at the point they answer a concrete design question. A conceptual illustration is not an implementing algorithm or measured result. Keep formal semantics precise even when intuitive language helps.
 
 Not a roadmap. A roadmap lists components in pipeline order (queue -> workers -> coordinator) or previews sections ("Section 3.2 describes X"). Instead:
 
@@ -63,6 +63,7 @@ Before editing a formula-heavy subsection, make a table: equation, what it is us
 - Prefer words for simple rules ("considers u->v only if u and v are in different groups and u's group cannot reach v's"); prefer a short inline formula when the words get convoluted (a trend update with clip).
 - **Only remove or correct, never add.** Do not introduce a variable, constraint, or assumption to make the design look more formal. A rule that one sentence states exactly needs no equation.
 - **Check that each kept equation holds**: run the mathematics read of `academic-writing/references/correctness-pass.md` and report its verdicts next to the audit table.
+- **Separate formal claims from engineering heuristics**: keep Propositions, Lemmas, and Theorems strictly to provable safety properties or invariants; move runtime-dependent heuristics (such as retry policies, capacity headroom, or starvation mitigation) into separate engineering prose, and re-sync earlier wording and algorithm pseudocode whenever a formal claim is narrowed.
 - Report the equation count before/after and the symbol list after.
 
 ## Terminology

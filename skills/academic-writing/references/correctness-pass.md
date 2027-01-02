@@ -13,6 +13,8 @@ For every equation, bound, lemma, and algorithm step in scope:
 5. **Direction.** Increase each input and check that the output moves the way the prose says.
 6. **Use.** The rule that the design and implementation sections describe is the rule the equation states. A bound proved for one variant does not cover another.
 
+7. **Formal claims vs. engineering heuristics.** Propositions, lemmas, and theorems must contain only strictly provable safety properties or invariants; runtime-dependent heuristics (such as starvation mitigation, retry policies, or capacity headroom) belong in separate engineering prose, not inside formal claims. Whenever a formal claim is narrowed, re-check all earlier prose and algorithm pseudocode for matching wording and priority order.
+
 Verdict per item: *holds*, *fails* (show the counterexample), or *not checked* (say what is missing). Do not repair a failing equation by adding a variable, an assumption, or a constraint; report it and give the author the options.
 
 ## Read 2: facts and citations

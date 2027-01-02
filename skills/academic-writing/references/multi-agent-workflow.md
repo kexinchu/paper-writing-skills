@@ -19,8 +19,8 @@ Coordinator freezes current manuscript/version, authorized scope, relevant secti
 
 ## Agent message contracts (compact)
 Writer: unit/version | diagnosed intent/strengths | findings | patch list | assembled candidate | verification/unknowns.
-Reviewer: unit/version | independent read-back | six-dimensional original/candidate table | G1–G3 checks | verification scope | findings | diff necessity | verdict.
+Reviewer: unit/version | independent read-back | nine-dimensional original/candidate score table (`Problem Significance`, `Novelty`, `Technical Depth`, `Technical Correctness`, `System Design`, `Evaluation Rigor`, `Baseline Fairness`, `Practical Applicability`, `Writing & Storytelling`) | G1–G3 checks | verification scope | findings | diff necessity | verdict.
 Writer response: issue ID → disposition + exact patch or evidence; list unchanged/reopened items.
-Coordinator final: exact reviewed version | verdict | final plan | scores | open nonblocking limitations | confirmation request.
+Coordinator final: exact reviewed version | verdict | final plan | 9-dimensional scores | open nonblocking limitations | confirmation request.
 
 Never show an unreviewed candidate as approved. A writing plan is not authorization to alter research, source files, or the author's hand edits.
